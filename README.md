@@ -4,11 +4,9 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
   <source media="(max-width: 600px)" srcset="assets/hero-m.webp">
-  <img src="assets/hero.webp" width="100%" alt="Ganesan G. Software engineer. AI agents, backends and cloud.">
+  <img src="assets/hero.webp" width="100%" alt="Ganesan G. Software engineer. AI agents, backends and cloud. SDE intern at Firstsource. Works with Python, Django, Node.js, React, Azure and Docker.">
 </picture>
 </a>
-
-<p align="center">SDE intern at Firstsource. Backend developer for Titanium 2027, my college tech fest.</p>
 
 <p align="center">
 <a href="https://ganesan.works"><img src="assets/button-portfolio.svg" height="42" alt="See the full portfolio"></a>&nbsp;

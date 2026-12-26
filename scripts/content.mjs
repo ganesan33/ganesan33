@@ -2,7 +2,7 @@
 export const person = {
   name: 'Ganesan G',
   line: 'Software engineer. AI agents, backends and cloud.',
-  now: 'SDE intern at Firstsource. Backend developer for Titanium 2027, my college tech fest.',
+  now: 'SDE intern at Firstsource. Works with Python, Django, Node.js, React, Azure and Docker.',
   site: 'https://ganesan.works',
   blog: 'https://blogs.ganesan.works',
   linkedin: 'https://www.linkedin.com/in/ganesan-g-14b1852a2',

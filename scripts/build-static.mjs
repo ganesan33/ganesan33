@@ -33,11 +33,9 @@ save('README.md', `<!-- Written by scripts/build-static.mjs from scripts/content
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
   <source media="(max-width: 600px)" srcset="assets/hero-m.webp">
-  <img src="assets/hero.webp" width="100%" alt="${esc(`${person.name}. ${person.line}`)}">
+  <img src="assets/hero.webp" width="100%" alt="${esc(`${person.name}. ${person.line} ${person.now}`)}">
 </picture>
 </a>
-
-<p align="center">${person.now}</p>
 
 <p align="center">
 ${buttons.map(([id, label, url]) => `<a href="${url}"><img src="assets/button-${id}.svg" height="42" alt="${label}"></a>`).join('&nbsp;\n')}
