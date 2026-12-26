@@ -8,11 +8,11 @@ ink,soft=(244,243,240),(168,174,183)
 lay=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(lay)
 if end:
     d.text((54,54) if m else (76,66),'Get in touch',font=B(138 if m else 150),fill=ink)
-    d.text((60,224) if m else (84,248),'For projects and collaboration',font=T(48 if m else 44),fill=ink)
-    d.text((60,H-96) if m else (84,H-96),'ganesanz3tg@gmail.com',font=T(44 if m else 36),fill=(200,205,212))
+    d.text((60,224) if m else (84,248),'For projects and collaboration',font=T(56 if m else 44),fill=ink)
+    d.text((60,H-100) if m else (84,H-96),'ganesanz3tg@gmail.com',font=T(50 if m else 36),fill=(200,205,212))
 elif m:
-    d.text((52,58),'Ganesan',font=B(172),fill=ink); d.text((60,268),'AI agents, backends and cloud',font=T(50),fill=ink)
-    d.text((60,H-140),'SDE intern at Firstsource',font=T(42),fill=soft); d.text((60,H-84),'Python, Django, Node.js, React, Azure, Docker',font=T(40),fill=soft)
+    d.text((52,58),'Ganesan',font=B(172),fill=ink); d.text((60,268),'AI agents, backends and cloud',font=T(58),fill=ink)
+    for k,l in enumerate(['SDE intern at Firstsource','Python, Django, Node.js','React, Azure, Docker']): d.text((60,H-208+k*60),l,font=T(48),fill=(186,191,199))
 else:
     d.text((74,62),'Ganesan',font=B(190),fill=ink); d.text((84,290),'AI agents, backends and cloud',font=T(50),fill=ink)
     d.text((84,H-124),'SDE intern at Firstsource',font=T(33),fill=soft); d.text((84,H-80),'Python, Django, Node.js, React, Azure, Docker',font=T(33),fill=soft); d.text((W-84,H-80),'ganesan.works',font=T(33),fill=soft,anchor='ra')

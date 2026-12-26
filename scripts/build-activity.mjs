@@ -93,11 +93,11 @@ function render(days, s, phone) {
   const shown = weeks.flat().filter(Boolean), max = Math.max(1, ...shown.map((d) => d.count));
   const best = shown.find((d) => d.count === max), high = phone ? 120 : 130;
 
-  const figures = [[s.total.toLocaleString('en-US'), 'contributions in the last year'], [String(s.active), 'active days'], [`${s.longest} days`, 'longest streak']];
+  const figures = [[s.total.toLocaleString('en-US'), phone ? 'contributions' : 'contributions in the last year'], [String(s.active), 'active days'], [`${s.longest} days`, 'longest streak']];
   let b = '';
   figures.forEach(([v, k], i) => {
     const x = phone ? pad + [0, 325, 325][i] : pad + i * 290, y = pad + 32 + (phone && i === 2 ? 92 : 0);
-    b += text(x, y, v, { size: phone && !i ? 60 : 42, font: 'sansb' }) + text(x, y + (phone && !i ? 36 : 30), k, { size: phone ? 21 : 19, fill: c.soft });
+    b += text(x, y, v, { size: phone && !i ? 60 : 42, font: 'sansb' }) + text(x, y + (phone && !i ? 36 : 30), k, { size: phone ? 26 : 19, fill: c.soft });
   });
 
   const base = pad + (phone ? 185 : 70) + high + sy * 6;
@@ -112,7 +112,7 @@ function render(days, s, phone) {
   let last = '', lastX = -99;
   weeks.forEach((week, i) => {
     const m = monthOf(week.find(Boolean).date), x = pad + i * step;
-    if (m !== last && x - lastX > 55 && x < W - pad - 50) { b += text(x, base + 30, m, { size: phone ? 20 : 17, fill: c.soft }); lastX = x; }
+    if (m !== last && x - lastX > (phone ? 70 : 55) && x < W - pad - 50) { b += text(x, base + 30, m, { size: phone ? 25 : 17, fill: c.soft }); lastX = x; }
     last = m;
   });
   const H = Math.round(base + 30 + pad - 12);

@@ -49,7 +49,7 @@ if(field){
   S.fog=new THREE.Fog('#07080a',NX*.55,NX*1.15)
   f=(x,y,t,m,c)=>{const u=x/NX,v=y/NX,a=t*TAU
     const w=Math.sin(u*9+v*5-a)*.5+Math.sin(u*4-v*11+a)*.32+Math.sin(u*15+v*3-a*2)*.12
-    const e=ss(-.35,.75,w),p=(u-v)*.7071,d=(u+v)*.7071,ridge=d+.05-.075*Math.sin(p*7-a+1)-.025*Math.sin(p*13+a),b=Math.exp(-ridge*ridge*NX*NX/2.6)*ss(phone?-.3:-.2,phone?.1:.22,p)
+    const e=ss(-.35,.75,w),p=(u-v)*.7071,d=(u+v)*.7071,ridge=d+.05-.075*Math.sin(p*7-a+1)-.025*Math.sin(p*13+a),b=Math.exp(-ridge*ridge*NX*NX/2.6)*ss(+(q.get('ra')||(phone?-.3:-.2)),+(q.get('rb')||(phone?.1:.22)),p)
     c.copy(base).lerp(mid,e*.55).lerp(hot,b);return w*NX*.032+b*NX*.006}
 }
 if(scene==='blog'){
