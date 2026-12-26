@@ -33,7 +33,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/activity/rhythm-m.svg">
-  <img src="assets/activity/rhythm.svg" width="100%" alt="Contribution rhythm, Dec 2025 — Dec 2026: 333 public contributions over 82 active days; longest streak 10 days; busiest month Oct 2026 with 77.">
+  <img src="assets/activity/rhythm.svg" width="100%" alt="Contribution rhythm, Dec 2025 — Dec 2026: 334 public contributions over 82 active days; longest streak 10 days; busiest month Oct 2026 with 77.">
 </picture>
 </p>
 
