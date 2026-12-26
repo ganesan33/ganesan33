@@ -1,6 +1,6 @@
 # How this profile is made
 
-All the pictures come from one 3D machine: a surface of small metal pins. In the header the pins move as a slow wave with one orange line running over it. In the project pictures they rise to form the agent logos, a face and a play button.
+All the pictures come from one 3D machine: a surface of small metal pins. In the header and at the end the pins move as a slow wave with one orange line running over it. In the project pictures they rise to form the agent logos, a face and a play button.
 
 - `scripts/content.mjs` holds the links, the skills and the picture descriptions. After a change, run `node scripts/build-static.mjs`. It redraws the buttons and the skills strip and rewrites `README.md`.
 - `scripts/build-activity.mjs` draws the contribution blocks from public GitHub data. A workflow runs it every day.

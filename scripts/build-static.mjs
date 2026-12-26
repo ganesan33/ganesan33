@@ -67,7 +67,7 @@ ${work.map((p) => `<a href="${p.link}"><img src="assets/${p.id}.webp" width="416
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/talk-still.webp">
   <source media="(max-width: 600px)" srcset="assets/talk-m.webp">
-  <img src="assets/talk.webp" width="100%" alt="${esc(`Let's talk: ${person.email}`)}">
+  <img src="assets/talk.webp" width="100%" alt="${esc(`Get in touch, for projects and collaboration: ${person.email}`)}">
 </picture>
 </a>
 `);

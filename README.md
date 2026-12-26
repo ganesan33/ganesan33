@@ -44,6 +44,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/talk-still.webp">
   <source media="(max-width: 600px)" srcset="assets/talk-m.webp">
-  <img src="assets/talk.webp" width="100%" alt="Let's talk: ganesanz3tg@gmail.com">
+  <img src="assets/talk.webp" width="100%" alt="Get in touch, for projects and collaboration: ganesanz3tg@gmail.com">
 </picture>
 </a>
